@@ -1,0 +1,485 @@
+/* ==================================== */
+/* 1. VARIÁVEIS DE COR E FONTES (:root) */
+/* ==================================== */
+:root {
+  --marrom-escuro: #6F4E37;
+  --caramelo: #C68642;
+  --dourado: #FFCC00;
+  --branco: #ffffff;
+  --creme: #5c3307;
+
+  --fonte-principal: 'Segoe UI', sans-serif;
+
+  --tamanho-titulo: 2.8rem;
+  --tamanho-subtitulo: 2.2rem;
+}
+
+/* ==================================== */
+/* 2. ESTILOS GLOBAIS E UTILIDADES      */
+/* ==================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte-principal);
+  background-color: var(--marrom-escuro);
+  /* fundo escuro */
+  color: var(--branco);
+  /* texto claro para contraste */
+  line-height: 1.2;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+h1,
+h2,
+h3,
+p {
+  color: var(--branco);
+}
+
+.produtos-grid h3,
+.produtos-grid p,
+.produtos-grid .preco {
+  color: #000;
+  /* texto escuro dentro da seção clara */
+}
+
+.btn {
+  background-color: var(--caramelo);
+  color: var(--branco) !important;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--dourado);
+  color: #000;
+}
+
+/* ==================================== */
+/* 3. HEADER (CABEÇALHO)                */
+/* ==================================== */
+header {
+  background-color: var(--caramelo);
+  padding: 1rem 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo {
+  height: 65px;
+  margin-right: 0.75rem;
+}
+
+.brand-name {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--marrom-escuro);
+}
+
+/* Menu */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--marrom-escuro);
+  font-weight: bold;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+nav a:not(.whatsapp-btn):hover {
+  color: var(--dourado);
+}
+
+.whatsapp-btn {
+  background-color: var(--dourado);
+  color: var(--marrom-escuro) !important;
+  padding: 0.5rem 1rem !important;
+  border-radius: 5px;
+}
+
+/* Responsivo Header */
+@media (max-width: 900px) {
+  header .container {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 1rem;
+  }
+
+  nav ul {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ==================================== */
+/* 4. HERO (DESTAQUE PRINCIPAL)         */
+/* ==================================== */
+.hero {
+  background-image: url(./imagens/hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  padding: 6rem 2rem;
+  border-bottom: 5px solid var(--caramelo);
+}
+
+.hero h1 {
+  font-size: var(--tamanho-titulo);
+  color: var(--marrom-escuro);
+  max-width: 900px;
+  margin: 0 auto 1rem;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin: 1.5rem auto 2.5rem;
+  max-width: 900px;
+}
+
+.btn-hero {
+  border-radius: 50px;
+  font-size: 1.1rem;
+  padding: 1rem 2rem;
+}
+
+/* ==================================== */
+/* 5. SEÇÃO DIFERENCIAIS               */
+/* ==================================== */
+.diferenciais {
+  background-color: var(--branco);
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.diferenciais h2 {
+  font-size: var(--tamanho-subtitulo);
+  color: var(--marrom-escuro);
+  margin-bottom: 3rem;
+}
+
+.diferenciais-content-wrapper {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  text-align: left;
+}
+
+.diferenciais-imagem-coluna {
+  flex: 1;
+  max-width: 45%;
+}
+
+.imagem-diferenciais {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.diferenciais-grid-coluna {
+  flex: 1;
+  max-width: 55%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.diferencial-item {
+  background-color: var(--caramelo);
+  padding: 10px 80px 10px 10px;
+  border-radius: 8px;
+  border-left: 5px solid var(--dourado);
+  transition: transform 0.3s ease;
+  color: var(--branco);
+}
+
+.diferencial-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(198, 134, 66, 0.2);
+}
+
+.diferencial-item h3 {
+  color: var(--creme);
+  margin-top: 0;
+  font-size: 25px;
+}
+
+/* Responsivo */
+@media (min-width: 768px) {
+  .diferenciais-grid-coluna {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .diferenciais-content-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .diferenciais-imagem-coluna,
+  .diferenciais-grid-coluna {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+/* ==================================== */
+/* 6. PRODUTOS EM DESTAQUE              */
+/* ==================================== */
+.produtos-destaque {
+  background-color: var(--creme);
+  padding: 5rem 0;
+}
+
+.produtos-destaque h2 {
+  text-align: center;
+  font-size: 60px;
+  color: var(--branco);
+  margin-bottom: 3rem;
+}
+
+.destaque-content-wrapper {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.destaque-info {
+  flex: 1;
+  max-width: 40%;
+}
+
+.imagem-destaque {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.chamada-secundaria h3 {
+  color: var(--caramelo);
+  font-size: 1.5rem;
+}
+
+.chamada-secundaria p {
+  color: var(--branco);
+}
+
+.destaque-cards-grid {
+  flex: 1;
+  max-width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.categoria-titulo {
+  color: var(--caramelo);
+  font-size: 1.5rem;
+  border-bottom: 2px solid var(--dourado);
+  padding-bottom: 0.5rem;
+}
+
+.grid-produtos-categoria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.produto-card {
+  background-color: var(--branco);
+  border: 1px solid var(--caramelo);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.produto-card:hover {
+  transform: translateY(-5px);
+}
+
+.produto-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.produto-card h4 {
+  color: var(--marrom-escuro);
+  margin: 0.5rem 0;
+}
+
+.produto-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.btn-comprar {
+  background-color: var(--dourado);
+  color: var(--marrom-escuro) !important;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+/* Responsivo Produtos */
+@media (max-width: 900px) {
+  .destaque-content-wrapper {
+    flex-direction: column;
+  }
+
+  .destaque-info,
+  .destaque-cards-grid {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .grid-produtos-categoria {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+/* ==================================== */
+/* 7. FOOTER (RODAPÉ)                    */
+/* ==================================== */
+footer {
+  background-color: var(--caramelo);
+  padding: 3rem 0;
+  color: var(--creme);
+}
+
+footer a {
+  color: var(--creme);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--dourado);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 3rem;
+  text-align: left;
+}
+
+.footer-coluna h3 {
+  color: var(--dourado);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.logo-footer {
+  height: 70px;
+  margin-right: 0.5rem;
+}
+
+.brand-name-footer {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--creme);
+}
+
+.copy {
+  font-size: 0.85rem;
+  margin-top: 1rem;
+  color: rgba(245, 245, 220, 0.7);
+}
+
+/* PRODUTOS */
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: #fffaf5;
+  /* fundo claro para contraste */
+  border: 2px solid var(--caramelo);
+  /* borda caramelo */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.produto {
+  background-color: #fdf8f4;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.produto:hover {
+  transform: translateY(-5px);
+}
+
+.produto img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.produto h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: var(--marrom-escuro);
+}
+
+.produto p {
+  margin: 0.25rem 0;
+}
+
+.preco {
+  font-weight: bold;
+  color: var(--caramelo);
+  margin-top: 0.5rem;
+}
+
+.btn {
+  margin-top: 1rem;
+}

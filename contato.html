@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato - Petite Saborito</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="brand-link">
+                <img src="./imagens/petite-removebg-preview.png" alt="Logo Petite Saborito" class="logo" />
+                <span class="brand-name">Petite Saborito</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="https://wa.me/5531999999999" target="_blank" class="whatsapp-btn btn">📞 Pedidos</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTEÚDO PRINCIPAL ===== -->
+    <main class="container" style="padding: 4rem 0;">
+
+        <h1 class="titulo-pagina" style="text-align:center; margin-bottom:2rem;">Fale Conosco</h1>
+
+        <section class="contato-section"
+            style="background-color:#000000; color:#000; border-radius:10px; padding:2rem; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+
+            <div class="contato-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;">
+
+                <!-- FORMULÁRIO DE CONTATO -->
+                <div class="contato-formulario">
+                    <h2 style="color:var(--marrom-escuro); margin-bottom:1rem;">Envie uma Mensagem</h2>
+                    <form action="#" method="post" style="display:flex; flex-direction:column; gap:1rem;">
+                        <div>
+                            <label for="nome" style="font-weight:bold;">Nome:</label><br>
+                            <input type="text" id="nome" name="nome" required
+                                style="width:100%; padding:0.8rem; border:1px solid #000000; border-radius:5px;">
+                        </div>
+
+                        <div>
+                            <label for="email" style="font-weight:bold;">E-mail:</label><br>
+                            <input type="email" id="email" name="email" required
+                                style="width:100%; padding:0.8rem; border:1px solid #ffffff; border-radius:5px;">
+                        </div>
+
+                        <div>
+                            <label for="mensagem" style="font-weight:bold;">Mensagem:</label><br>
+                            <textarea id="mensagem" name="mensagem" rows="5" required
+                                style="width:100%; padding:0.8rem; border:1px solid #000000; border-radius:5px;"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn" style="align-self:flex-start;">Enviar</button>
+                    </form>
+                </div>
+
+                <!-- INFORMAÇÕES DE CONTATO -->
+                <div class="contato-info">
+                    <h2 style="color:var(--marrom-escuro); margin-bottom:1rem;">Informações</h2>
+                    <p>📍 <strong>Endereço:</strong> Rua das Delícias, 123 - Nova Lima, MG </p>
+                    <p>📞 <strong>Telefone:</strong> (31) 99999-9999</p>
+                    <p>📧 <strong>E-mail:</strong> contato@petitesaborito.com.br</p>
+
+                    <h3 style="color:var(--caramelo); margin-top:2rem;">Horários de Funcionamento</h3>
+                    <p>Segunda a Sexta: 8h às 18h</p>
+                    <p>Sábado: 8h às 13h</p>
+
+                    <a href="https://wa.me/5531999999999" target="_blank" class="btn"
+                        style="margin-top:1rem; display:inline-block;">💬 Falar no_
